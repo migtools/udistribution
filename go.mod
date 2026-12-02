@@ -162,4 +162,4 @@ require (
 // openshift/docker-distribution release-4.19 branch which contains following unmerged distribution/distribution PRs:
 // - aws shared config support (sts assume role)
 // - AWS_CA_BUNDLE support for self-signed certificates (OADP-3143, fixes OADP-641)
-replace github.com/distribution/distribution/v3 => github.com/openshift/docker-distribution/v3 v3.0.0-20250730075113-f365bc3b1cc3
+replace github.com/distribution/distribution/v3 => github.com/openshift/docker-distribution/v3 v3.0.0-20260730133306-e4a5c6704ae7

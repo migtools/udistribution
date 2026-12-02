@@ -278,8 +278,8 @@ github.com/opencontainers/image-spec v1.1.1 h1:y0fUlFfIZhPF1W537XOLg0/fcx6zcHCJw
 github.com/opencontainers/image-spec v1.1.1/go.mod h1:qpqAh3Dmcf36wStyyWU+kCeDgrGnAve2nCC8+7h8Q0M=
 github.com/opencontainers/runtime-spec v1.2.1 h1:S4k4ryNgEpxW1dzyqffOmhI1BHYcjzU8lpJfSlR0xww=
 github.com/opencontainers/runtime-spec v1.2.1/go.mod h1:jwyrGlmzljRJv/Fgzds9SsS/C5hL+LL3ko9hs6T5lQ0=
-github.com/openshift/docker-distribution/v3 v3.0.0-20250730075113-f365bc3b1cc3 h1:9C0uygVEO734aZTmQa1N+n1QlD1NIVAGnBBSpUq/ESo=
-github.com/openshift/docker-distribution/v3 v3.0.0-20250730075113-f365bc3b1cc3/go.mod h1:tUOEMWtC6LKrpwAWIA1jiABz6FJU0jnC+irv2xGcYeM=
+github.com/openshift/docker-distribution/v3 v3.0.0-20260730133306-e4a5c6704ae7 h1:G/FSvyxFQbPTygpOmwnox13vVzO+3Roj4B1I++8iig4=
+github.com/openshift/docker-distribution/v3 v3.0.0-20260730133306-e4a5c6704ae7/go.mod h1:Cb7z8ZwjVAkMQyfRArKo2/KpBK6ySpmqnBdxhlAnBjk=
 github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c h1:+mdjkGKdHQG3305AYmdv1U2eRNDiU2ErMBj1gwrq8eQ=
 github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c/go.mod h1:7rwL4CYBLnjLxUqIJNnCWiEdr3bn6IUYi15bNlnbCCU=
 github.com/pkg/errors v0.8.0/go.mod h1:bwawxfHBFNV+L2hUp1rHADufV3IMtnDRdf1r5NINEl0=
